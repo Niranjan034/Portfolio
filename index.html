@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kandula Venkata Niranjan Reddy - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-logo">
+                    <h3>Niranjan Reddy</h3>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#education" class="nav-link">Education</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#internships" class="nav-link">Internships</a>
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <a href="#" class="btn btn--primary btn--sm" id="viewResume" target="_blank">View Resume</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Kandula Venkata Niranjan Reddy</h1>
+                    <p class="hero-subtitle">Full Stack Developer | Data Analyst | ML Engineer</p>
+                    <p class="hero-description">
+                        Passionate Full Stack Developer and Data Analyst with expertise in modern web technologies and
+                        machine learning. Currently pursuing BTech in Computer Science with AI & Data Science
+                        specialization, bringing innovative solutions to complex technical challenges.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn--primary btn--lg">Hire Me</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Bachelor of Technology in Computer Science and Engineering (AI & DS)</h3>
+                            <p class="institution">Vishnu Institute of Technology, Bhimavaram</p>
+                            <div class="timeline-meta">
+                                <span class="duration">2022-2026</span>
+                                <span class="score">CGPA: 8.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Intermediate</h3>
+                            <p class="institution">Narayana Junior College, Guntur</p>
+                            <div class="timeline-meta">
+                                <span class="duration">2020-2022</span>
+                                <span class="score">97%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Secondary School Education</h3>
+                            <p class="institution">Nalanda High School, Y.Palem</p>
+                            <div class="timeline-meta">
+                                <span class="duration">2020</span>
+                                <span class="score">97%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">HTML</span>
+                        <span class="skill-badge">CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">ReactJS</span>
+                        <span class="skill-badge">Express</span>
+                        <span class="skill-badge">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Science & ML</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">Machine Learning</span>
+                        <span class="skill-badge">Data Visualization</span>
+                        <span class="skill-badge">Statistical Analysis</span>
+                        <span class="skill-badge">Data Science</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">Firebase</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">GitLab</span>
+                        <span class="skill-badge">Tableau</span>
+                        <span class="skill-badge">PowerBI</span>
+                        <span class="skill-badge">VS Code</span>
+                        <span class="skill-badge">Jupyter Notebook</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card card">
+                    <div class="card__body">
+                        <h3>Employee Management System</h3>
+                        <p class="project-duration">May 2025 - July 2025</p>
+                        <p>Role-based Employee Management System with RBAC module, automated HR workflows, and
+                            responsive UI for seamless employee onboarding and performance management.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">REST APIs</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="project-card card">
+                    <div class="card__body">
+                        <h3>CartNext - E-Commerce Platform</h3>
+                        <p class="project-duration">Jan 2025 - June 2025</p>
+                        <p>Full-stack MERN e-commerce platform with secure authentication, product categorization, cart
+                            management, and admin dashboards with real-time inventory tracking.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">JWT</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="project-card card">
+                    <div class="card__body">
+                        <h3>Product Recommendation System</h3>
+                        <p class="project-duration">Dec 2024 - May 2025</p>
+                        <p>ML-based recommendation system using collaborative filtering and user behavior analysis to
+                            enhance personalized shopping experiences and improve click-through rates.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Scikit-learn</span>
+                            <span class="tech-badge">Tableau</span>
+                            <span class="tech-badge">NumPy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card">
+                    <div class="card__body">
+                        <h3>Real-time Chat Application</h3>
+                        <p class="project-duration">2024</p>
+                        <p>Real-time messaging application with WebSocket communication, user authentication, typing
+                            indicators, and support for both one-on-one and group chats.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Socket.IO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="section">
+        <div class="container">
+            <h2 class="section-title">Internships</h2>
+            <div class="internships-grid">
+                <div class="internship-card card">
+                    <div class="card__body">
+                        <div class="internship-header">
+                            <div class="company-logo">SB</div>
+                            <div class="internship-info">
+                                <h3>Data Analytics with Tableau Intern</h3>
+                                <p class="company">SmartBridge</p>
+                                <p class="duration">June 2025 - July 2025 • Remote</p>
+                            </div>
+                        </div>
+                        <p>Completed 2-month internship focusing on data visualization and dashboard creation. Built
+                            interactive dashboards and analytical reports demonstrating real-world data analytics
+                            applications.</p>
+                    </div>
+                </div>
+
+                <div class="internship-card card">
+                    <div class="card__body">
+                        <div class="internship-header">
+                            <div class="company-logo">RX</div>
+                            <div class="internship-info">
+                                <h3>Data Science Intern</h3>
+                                <p class="company">Rinex</p>
+                                <p class="duration">January 2024 - March 2024 • Remote</p>
+                            </div>
+                        </div>
+                        <p>Gained hands-on experience in data preprocessing, EDA, and visualization. Applied ML
+                            algorithms to real-world datasets for predictive analysis and data-driven decision making.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>ReactJS</h3>
+                        <p class="provider">Infosys Springboard</p>
+                        <p class="cert-year">2025</p>
+                    </div>
+                </div>
+
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>Data Science</h3>
+                        <p class="provider">Rinex</p>
+                        <p class="cert-year">2024</p>
+                    </div>
+                </div>
+
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>Google AI & ML</h3>
+                        <p class="provider">EduSkills</p>
+                        <p class="cert-year">2024</p>
+                    </div>
+                </div>
+
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>Fundamentals of Deep Learning</h3>
+                        <p class="provider">NVIDIA</p>
+                        <p class="cert-year">2024</p>
+                    </div>
+                </div>
+
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>Full Stack Web Development with Node.js</h3>
+                        <p class="provider">Codinza</p>
+                        <p class="cert-year">2025</p>
+                    </div>
+                </div>
+
+                <div class="certification-card card">
+                    <div class="card__body">
+                        <h3>Data Analytics with Tableau</h3>
+                        <p class="provider">SmartBridge</p>
+                        <p class="cert-year">2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in new opportunities and collaborations. Feel free to reach out!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:niranjanreddykandula7843@gmail.com">niranjanreddykandula7843@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <a href="tel:+918247697843">+91-8247697843</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <a href="https://www.linkedin.com/in/Niranjan_Kandula" target="_blank">LinkedIn</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🐙</span>
+                            <a href="https://github.com/Niranjan034" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
